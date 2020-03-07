@@ -10,3 +10,12 @@ https://codex.wordpress.org/Function_Reference/sanitize_title
 ```
 It should return a formatted value, the output would be this: 
 `this-long-title-is-what-my-post-or-page-might-be`
+
+#### Proper formatting of post_date for wp_insert_post?
+https://wordpress.stackexchange.com/questions/37163/proper-formatting-of-post-date-for-wp-insert-post
+```
+$postdate = '2010-02-23 18:57:33';
+```
+
+#### Wordpress cronjob every 3 minutes
+https://stackoverflow.com/questions/39442982/wordpress-cronjob-every-3-minutes
