@@ -22,3 +22,6 @@ https://stackoverflow.com/questions/39442982/wordpress-cronjob-every-3-minutes
 
 #### How do I set a featured image (thumbnail) by image URL when using wp_insert_post()?
 https://wordpress.stackexchange.com/questions/40301/how-do-i-set-a-featured-image-thumbnail-by-image-url-when-using-wp-insert-post
+
+#### How to Fix FTP Permission Errors on Google Cloud
+https://www.onepagezen.com/fix-ftp-permission-errors-google-cloud/
