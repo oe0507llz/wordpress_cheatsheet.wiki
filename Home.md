@@ -25,3 +25,6 @@ https://wordpress.stackexchange.com/questions/40301/how-do-i-set-a-featured-imag
 
 #### How to Fix FTP Permission Errors on Google Cloud
 https://www.onepagezen.com/fix-ftp-permission-errors-google-cloud/
+
+#### How to Resize the Large PayPal Button in WordPress
+https://cre8tivediva.com/how-to-resize-the-large-paypal-button-in-wordpress/
