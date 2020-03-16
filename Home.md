@@ -28,3 +28,9 @@ https://www.onepagezen.com/fix-ftp-permission-errors-google-cloud/
 
 #### How to Resize the Large PayPal Button in WordPress
 https://cre8tivediva.com/how-to-resize-the-large-paypal-button-in-wordpress/
+
+#### How to Remove Author Name from WordPress Posts (2 Easy Ways)
+https://www.wpbeginner.com/wp-themes/how-to-remove-author-name-from-wordpress-posts/
+```
+get_the_author()
+```
