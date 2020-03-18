@@ -34,3 +34,10 @@ https://www.wpbeginner.com/wp-themes/how-to-remove-author-name-from-wordpress-po
 ```
 get_the_author()
 ```
+
+#### Display time of post
+https://en.forums.wordpress.com/topic/display-time-of-post/ <br>
+going to Menu -> Settings and under ‘Date Format’ select ‘Custom’ and enter this format
+```
+l, j F Y, G:i
+```
