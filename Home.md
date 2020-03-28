@@ -41,3 +41,11 @@ going to Menu -> Settings and under ‘Date Format’ select ‘Custom’ and en
 ```
 l, j F Y, G:i
 ```
+
+#### Can I Change The Site Title And Tagline Font Sizes?
+https://www.prodesigns.com/wordpress-themes/support/topic/can-i-change-the-site-title-and-tagline-font-sizes
+```
+.site-title a{
+   font-size: 40px;
+}
+```
