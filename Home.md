@@ -49,3 +49,11 @@ https://www.prodesigns.com/wordpress-themes/support/topic/can-i-change-the-site-
    font-size: 40px;
 }
 ```
+
+#### Problem with center-aligned image captions
+https://wordpress.org/support/topic/problem-with-center-aligned-image-captions/
+```
+figcaption {
+    text-align: center;
+}
+```
