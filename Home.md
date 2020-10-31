@@ -50,6 +50,9 @@ https://www.prodesigns.com/wordpress-themes/support/topic/can-i-change-the-site-
 }
 ```
 
+#### How to Fix the “Is its parent directory writable by the server?” WordPress Error
+https://www.hostinger.com/tutorials/fix-the-is-its-parent-directory-writable-by-the-server-wordpress-error
+
 #### Problem with center-aligned image captions
 https://wordpress.org/support/topic/problem-with-center-aligned-image-captions/
 ```
