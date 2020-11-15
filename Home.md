@@ -60,3 +60,9 @@ figcaption {
     text-align: center;
 }
 ```
+
+#### Wordpress Plugin Installation - Failed to connect to FTP Server
+https://stackoverflow.com/questions/21316282/wordpress-plugin-installation-failed-to-connect-to-ftp-server-safest-solutio
+```
+define('FS_METHOD', 'direct');
+```
